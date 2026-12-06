@@ -1,4 +1,4 @@
--- Growtopia x64 offsets - generated 2026-12-05 14:52:34Z
+-- Growtopia x64 offsets - generated 2026-12-06 14:50:29Z
 return {
   image_base = 0x140000000,
   SendPacket                         = 0x00C57A90,
