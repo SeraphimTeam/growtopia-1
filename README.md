@@ -12,9 +12,9 @@
 |---|---|
 | image base | `0x140000000` |
 | `.text` | `0x00001000-0x01C85350` |
-| SHA-256 | `ae4f1af2464290273c7735f2e65bbc58688164a9f39cf56fca063c727f758cf5` |
+| SHA-256 | `f807789516b19b0800593fc9de2f112108668971efbd5f831d21336f83bbf516` |
 | functions in `.pdata` | 75082 |
-| generated | 2026-12-06 14:50:29Z |
+| generated | 2026-12-09 19:36:02Z |
 
 | Status | Count | Meaning |
 | ------ | ----: | ------- |
