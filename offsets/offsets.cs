@@ -1,4 +1,4 @@
-// Growtopia x64 offsets - generated 2026-12-18 11:44:50Z
+// Growtopia x64 offsets - generated 2026-12-19 11:13:04Z
 public static class Offsets {
     public const Int64 SendPacket = 0xC57A90; // SendPacket(int type, std::string* text, ENetPeer* peer) - pr
     public const Int64 SendPacketRaw = 0xC57BB0; // SendPacketRaw(int type, void* data, int len, ENetPeer* peer,
