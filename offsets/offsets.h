@@ -1,5 +1,5 @@
-// Growtopia x64 offsets - generated 2026-12-20 11:20:42Z
-// image base 0x140000000  build hash 5fa8225ba52d178f
+// Growtopia x64 offsets - generated 2026-12-21 13:45:31Z
+// image base 0x140000000  build hash 68cee8450b070c52
 #pragma once
 namespace gt {
     constexpr uintptr_t kSendPacket = 0x00C57A90; // SendPacket(int type, std::string* text, ENetPeer* peer) - pr
